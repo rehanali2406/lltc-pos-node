@@ -1,0 +1,3 @@
+# Add live LinkLooot Chain 7011 bootnodes before public launch:
+# EL_BOOTNODES="enode://<pubkey>@<ip>:30303"
+# CL_BOOTNODES="enr:-..."

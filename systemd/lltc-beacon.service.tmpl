@@ -1,0 +1,16 @@
+[Unit]
+Description=LinkLooot (7011) PoS Consensus Client (Prysm Beacon)
+After=lltc-geth.service
+Requires=lltc-geth.service
+
+[Service]
+User=__USER__
+ExecStartPre=/bin/bash -c 'for i in $(seq 1 60); do (echo >/dev/tcp/127.0.0.1/8551) 2>/dev/null && sleep 1 && exit 0; sleep 0.5; done; exit 1'
+ExecStart=__NODE_DIR__/bin/beacon-chain --datadir=__NODE_DIR__/cl-data --chain-config-file=__NODE_DIR__/cl/config.yml --genesis-state=__NODE_DIR__/cl/genesis.ssz --execution-endpoint=http://127.0.0.1:8551 --jwt-secret=__NODE_DIR__/jwt.hex --rpc-host=127.0.0.1 --rpc-port=4000 --grpc-gateway-host=127.0.0.1 --grpc-gateway-port=3500 --p2p-tcp-port=13000 --p2p-udp-port=12000 --sync-from=head --accept-terms-of-use
+Restart=always
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=60
+
+[Install]
+WantedBy=multi-user.target

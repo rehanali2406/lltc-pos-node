@@ -1,0 +1,24 @@
+# Node databases & logs
+el-data/
+cl-data/
+val-data/
+*.log
+*.bak
+
+# Binaries (downloaded via scripts/install.sh)
+bin/
+geth
+beacon-chain
+validator
+
+# Secrets & validator keys (NEVER commit)
+jwt.hex
+wallet/
+keystores/
+wallet-pass.txt
+*.keystore
+*.json.bak
+
+# OS / Editor files
+.DS_Store
+*.swp

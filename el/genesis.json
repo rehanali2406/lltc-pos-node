@@ -1,0 +1,35 @@
+{
+  "config": {
+    "chainId": 7011,
+    "homesteadBlock": 0,
+    "eip150Block": 0,
+    "eip155Block": 0,
+    "eip158Block": 0,
+    "byzantiumBlock": 0,
+    "constantinopleBlock": 0,
+    "petersburgBlock": 0,
+    "istanbulBlock": 0,
+    "berlinBlock": 0,
+    "londonBlock": 0,
+    "terminalTotalDifficulty": 3500000000,
+    "terminalTotalDifficultyPassed": true,
+    "ethash": {},
+    "shanghaiTime": 0,
+    "cancunTime": 1798688861,
+    "blobSchedule": {
+      "cancun": {
+        "target": 3,
+        "max": 6,
+        "baseFeeUpdateFraction": 3338477
+      }
+    }
+  },
+  "nonce": "0x0000000000000042",
+  "timestamp": "0x67488000",
+  "extraData": "0x4b696c6f526967204d61696e6e65742047656e65736973",
+  "gasLimit": "0x1c9c380",
+  "difficulty": "0x64",
+  "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "coinbase": "0x0000000000000000000000000000000000000000",
+  "alloc": {}
+}

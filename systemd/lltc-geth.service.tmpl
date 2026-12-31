@@ -1,0 +1,15 @@
+[Unit]
+Description=LinkLooot (7011) PoS Execution Client (Geth)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=__USER__
+ExecStart=__NODE_DIR__/bin/geth --datadir __NODE_DIR__/el-data --state.scheme=hash --networkid 7011 --port 30303 --http --http.addr 127.0.0.1 --http.port 8545 --http.api eth,net,web3,txpool,engine --authrpc.addr 127.0.0.1 --authrpc.port 8551 --authrpc.jwtsecret __NODE_DIR__/jwt.hex --syncmode full
+Restart=always
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=60
+
+[Install]
+WantedBy=multi-user.target
