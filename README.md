@@ -5,8 +5,8 @@ Official Proof-of-Stake node configuration and deployment scripts for LinkLooot 
 Legacy PoW source tree: https://github.com/rehanali2406/kilorig-core-geth
 
 ## Quick Start
-1. git clone https://github.com/rehanali2406/elink-pos-node.git
-2. cd elink-pos-node
+1. git clone https://github.com/rehanali2406/lltc-pos-node.git
+2. cd lltc-pos-node
 3. Place Geth (v1.17.10+) at ./bin/geth and official genesis.ssz at ./cl/genesis.ssz
 4. bash scripts/install.sh
 5. sudo systemctl start lltc-geth lltc-beacon
