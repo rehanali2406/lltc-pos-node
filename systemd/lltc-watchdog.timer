@@ -1,0 +1,10 @@
+[Unit]
+Description=Run LinkLooot (7011) PoS Watchdog every 2 minutes
+
+[Timer]
+OnBootSec=90s
+OnUnitActiveSec=2min
+Unit=lltc-watchdog.service
+
+[Install]
+WantedBy=timers.target

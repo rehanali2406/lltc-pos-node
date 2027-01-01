@@ -1,0 +1,7 @@
+[Unit]
+Description=LinkLooot (7011) PoS Auto-Recovery Watchdog
+After=lltc-beacon.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 __NODE_DIR__/scripts/watchdog.py
